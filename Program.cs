@@ -31,4 +31,3 @@ class Program
         Console.WriteLine("Fin du programme.");
     }
 }
-```
